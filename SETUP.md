@@ -1,4 +1,4 @@
-# ToolForgeHub — $0 SEO Setup
+# Frezilo — $0 SEO Setup
 
 ## GitHub username
 Your GitHub username is the part after github.com/ in your profile URL.

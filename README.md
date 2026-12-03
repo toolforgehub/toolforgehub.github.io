@@ -1,4 +1,4 @@
-# ToolForgeHub
+# Frezilo
 
 Free browser-based utilities hosted on GitHub Pages.
 

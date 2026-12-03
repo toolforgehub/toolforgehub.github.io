@@ -1,4 +1,4 @@
-# ToolForgeHub Google SEO setup
+# Frezilo Google SEO setup
 
 Website: https://toolforgehub.github.io/
 Sitemap: https://toolforgehub.github.io/sitemap.xml

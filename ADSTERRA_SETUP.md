@@ -1,4 +1,4 @@
-# ToolForgeHub Adsterra setup
+# Frezilo Adsterra setup
 
 The package includes clearly labeled ad slots. Do not paste fake or generic ad code. Use the exact code generated in your Adsterra publisher dashboard.
 
