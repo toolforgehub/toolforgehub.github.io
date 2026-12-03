@@ -1,0 +1,35 @@
+name: Apply Frezilo brand across site pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - '.github/scripts/rebrand.py'
+      - '.github/workflows/rebrand.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  rebrand:
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out site
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Apply Frezilo branding to every page and project guide
+        run: python3 .github/scripts/rebrand.py
+      - name: Commit brand updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add '*.html' '*.md'
+          if git diff --cached --quiet; then
+            echo "All brand references are already updated."
+          else
+            git commit -m "Apply Frezilo branding across all pages [skip ci]"
+            git push
+          fi
