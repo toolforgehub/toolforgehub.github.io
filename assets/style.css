@@ -474,3 +474,9 @@ footer{
   html{scroll-behavior:auto}
   *,*:before,*:after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
 }
+/* Frezilo shared brand polish */
+.brand{letter-spacing:-.045em}
+.brand:focus-visible,.navlinks a:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid rgba(36,87,255,.45);outline-offset:3px}
+.tool-wrap,.tool-box,.tool-header,.content{scroll-margin-top:90px}
+img{max-width:100%;height:auto}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
